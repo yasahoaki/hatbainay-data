@@ -1,4 +1,4 @@
-# Chính sách quyền riêng tư của hatbainay
+# Chính sách quyền riêng tư của hatbainayne
 
 - **Micro:** chỉ dùng khi bạn bấm "Thử giọng". Âm thanh được phân tích ngay trên máy để đoán nhóm giọng, không được lưu và không được gửi đi.
 - **Bài đã lưu:** chỉ nằm trên máy của bạn.
@@ -10,7 +10,7 @@ Liên hệ: https://github.com/yasahoaki/hatbainay-data/issues
 
 ---
 
-# hatbainay Privacy Policy
+# hatbainayne Privacy Policy
 
 The microphone is used only when you tap the voice test. Audio is analysed on your device and is never stored or sent. Saved songs stay on your device. The app has no accounts, ads or tracking and collects no personal data. It downloads its song list from GitHub, which may log your IP address, and opens YouTube or GitHub when you tap a link; those services have their own policies.
 
