@@ -4378,6 +4378,111 @@
       "youtube_id": "TWENSOzPaBk",
       "tone_label": "Tone song ca",
       "note": ""
+    },
+    {
+      "id": "s281",
+      "title": "Rất Lâu Rồi Mới Khóc",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "HzMUyGXqrvk",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s282",
+      "title": "Em Sẽ Là Người Ra Đi",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "5tsFRNrcsSU",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s283",
+      "title": "Về Quê",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "",
+      "youtube_id": "wMFmbmjzUro",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s284",
+      "title": "Tình Xưa Nghĩa Cũ",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "R50PkMT_9h0",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s285",
+      "title": "Không Bao Giờ Quên Anh",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "",
+      "youtube_id": "HKuaH5dG5_Y",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s286",
+      "title": "Hương Xưa",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "",
+      "youtube_id": "dRSRvZIYtvQ",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s287",
+      "title": "Nếu Ai Có Hỏi",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "kfF_arXEWCU",
+      "tone_label": "Tone song ca",
+      "note": ""
     }
   ]
 }
