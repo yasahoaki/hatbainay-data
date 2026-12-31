@@ -4483,6 +4483,126 @@
       "youtube_id": "kfF_arXEWCU",
       "tone_label": "Tone song ca",
       "note": ""
+    },
+    {
+      "id": "s288",
+      "title": "Tình Em Là Đại Dương",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "6gvfp6Alptc",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s289",
+      "title": "Để Nhớ Một Thời Ta Đã Yêu",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "RlbALS9_hfk",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s290",
+      "title": "Nỗi Buồn Gác Trọ",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "",
+      "youtube_id": "d_SziVypz28",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s291",
+      "title": "Mùa Đông Của Anh",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "",
+      "youtube_id": "6R1gPaamkDY",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s292",
+      "title": "Bình Yên Nhé",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "-G8MC_9hXkg",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s293",
+      "title": "Em Thua Cô Ta",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "DkFpqOMVetg",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s294",
+      "title": "Tình Thắm Duyên Quê",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "",
+      "youtube_id": "ZUSf87Aoa2M",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s295",
+      "title": "Duyên Quê",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "",
+      "youtube_id": "eL_ZCQMpiwY",
+      "tone_label": "Tone song ca",
+      "note": ""
     }
   ]
 }
