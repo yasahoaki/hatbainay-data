@@ -1,0 +1,56 @@
+name: Cập nhật bài hát hàng tuần
+
+on:
+  schedule:
+    - cron: '0 20 * * 0' # thứ Hai 3:00 giờ Việt Nam
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [crawl.mjs, .github/workflows/weekly.yml]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: weekly
+
+defaults:
+  run:
+    shell: bash # bật pipefail để crawler lỗi thì job báo lỗi
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+      - name: Sửa link hỏng, đưa thẳng vào main
+        run: |
+          node crawl.mjs
+          if ! git diff --quiet; then
+            git commit -am 'Sửa link hỏng'
+            git push origin HEAD:main
+          fi
+
+      - name: Tìm bài mới, tạo pull request
+        run: |
+          node crawl.mjs --discover | tee /tmp/crawl.log
+          git diff --quiet && exit 0
+          { echo 'Merge để đưa các bài này vào app. Bài sai thì xoá khỏi `songs.json` và thêm tên vào `skip_titles` để lần sau không tìm lại.'
+            echo
+            grep '^BÀI MỚI' /tmp/crawl.log | sed 's/^BÀI MỚI */- /'
+          } > /tmp/body.md
+          git switch -C bai-moi
+          git commit -am 'Thêm bài mới'
+          git push --force origin bai-moi
+          if [ -n "$(gh pr list --head bai-moi --state open --json number --jq '.[].number')" ]; then
+            gh pr edit bai-moi --body-file /tmp/body.md
+          else
+            gh pr create --base main --head bai-moi --title 'Bài mới tuần này' --body-file /tmp/body.md
+          fi

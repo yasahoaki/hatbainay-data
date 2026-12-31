@@ -1,0 +1,3221 @@
+{
+  "version": "2026.12.31",
+  "skip_titles": [],
+  "voice_groups": [
+    {
+      "id": "nam_tram",
+      "label": "Nam trầm",
+      "desc": "Ấm, xuống thấp dễ"
+    },
+    {
+      "id": "nam_trung",
+      "label": "Nam trung",
+      "desc": "Phổ thông, dễ hát nhất"
+    },
+    {
+      "id": "nam_cao",
+      "label": "Nam cao",
+      "desc": "Sáng, lên cao tốt"
+    },
+    {
+      "id": "nu_tram",
+      "label": "Nữ trầm",
+      "desc": "Dày, hợp nhạc sâu lắng"
+    },
+    {
+      "id": "nu_trung",
+      "label": "Nữ trung",
+      "desc": "Phổ thông, dễ hát nhất"
+    },
+    {
+      "id": "nu_cao",
+      "label": "Nữ cao",
+      "desc": "Trong, hợp ballad/pop cao"
+    },
+    {
+      "id": "song_ca",
+      "label": "Song ca",
+      "desc": "Hát đôi nam nữ"
+    }
+  ],
+  "genres": [
+    {
+      "id": "bolero",
+      "label": "Bolero / Trữ tình"
+    },
+    {
+      "id": "ballad",
+      "label": "Ballad / Nhạc buồn"
+    },
+    {
+      "id": "nhac_tre",
+      "label": "Nhạc trẻ / Pop"
+    },
+    {
+      "id": "soi_dong",
+      "label": "Sôi động / Remix"
+    },
+    {
+      "id": "que_huong",
+      "label": "Quê hương / Dân ca"
+    },
+    {
+      "id": "nhac_xua",
+      "label": "Nhạc xưa / Tiền chiến"
+    }
+  ],
+  "songs": [
+    {
+      "id": "s001",
+      "title": "Duyên Phận",
+      "artist": "Như Quỳnh",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "CZO9CbtOEmg",
+      "tone_label": "Tone nữ",
+      "note": "Quốc dân, dễ vào nhịp"
+    },
+    {
+      "id": "s002",
+      "title": "Vùng Lá Me Bay",
+      "artist": "Như Quỳnh",
+      "voice_groups": [
+        "nu_trung",
+        "nu_cao"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "vjsD-5ptthw",
+      "tone_label": "Tone nữ",
+      "note": "Giai điệu nhẹ, dễ nhớ"
+    },
+    {
+      "id": "s003",
+      "title": "Người Tình Mùa Đông",
+      "artist": "Như Quỳnh",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "HOusVCiSX8Q",
+      "tone_label": "Tone nữ",
+      "note": "Ai cũng thuộc điệp khúc"
+    },
+    {
+      "id": "s004",
+      "title": "Chuyện Hoa Sim",
+      "artist": "Như Quỳnh",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "ePg3HKVp-eE",
+      "tone_label": "Tone nữ",
+      "note": "Kể chuyện, nhiều cảm xúc"
+    },
+    {
+      "id": "s005",
+      "title": "Áo Mới Cà Mau",
+      "artist": "Phi Nhung",
+      "voice_groups": [
+        "nu_trung",
+        "nu_cao"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "e-pTtuzSo0s",
+      "tone_label": "Tone nữ",
+      "note": "Vui tươi, rộn ràng"
+    },
+    {
+      "id": "s006",
+      "title": "Bông Điên Điển",
+      "artist": "Phi Nhung",
+      "voice_groups": [
+        "nu_trung",
+        "nu_cao"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "X0CAfhPnO3A",
+      "tone_label": "Tone nữ",
+      "note": "Đậm chất miền Tây"
+    },
+    {
+      "id": "s007",
+      "title": "Sầu Tím Thiệp Hồng",
+      "artist": "Quang Lê / Lệ Quyên",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "LPrOVzOHgZQ",
+      "tone_label": "Tone song ca",
+      "note": "Song ca quốc dân"
+    },
+    {
+      "id": "s008",
+      "title": "Con Đường Xưa Em Đi",
+      "artist": "Chế Linh",
+      "voice_groups": [
+        "nam_tram",
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero",
+        "nhac_xua"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "cXNEaBpwzD0",
+      "tone_label": "Tone nam",
+      "note": "Nhịp đều, dễ hát"
+    },
+    {
+      "id": "s009",
+      "title": "Thành Phố Buồn",
+      "artist": "Chế Linh",
+      "voice_groups": [
+        "nam_tram",
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero",
+        "nhac_xua"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "lcCqNbq5Iig",
+      "tone_label": "Tone nam",
+      "note": "Nhịp chậm, rất dễ hát"
+    },
+    {
+      "id": "s010",
+      "title": "Đoạn Tuyệt",
+      "artist": "Chế Linh",
+      "voice_groups": [
+        "nam_tram",
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero",
+        "nhac_xua"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "QOE4qoYkar0",
+      "tone_label": "Tone nam",
+      "note": "Buồn, cần luyến nhẹ"
+    },
+    {
+      "id": "s011",
+      "title": "Đắp Mộ Cuộc Tình",
+      "artist": "Đan Nguyên",
+      "voice_groups": [
+        "nam_trung",
+        "nam_cao"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "VAHjzL_gvxg",
+      "tone_label": "Tone nam",
+      "note": "Cao trào ở điệp khúc"
+    },
+    {
+      "id": "s012",
+      "title": "Lâu Đài Tình Ái",
+      "artist": "Đàm Vĩnh Hưng / Cẩm Ly",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "bolero",
+        "nhac_xua"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "IC3orxTj2n8",
+      "tone_label": "Tone song ca",
+      "note": "Không khí vui, ai cũng thuộc"
+    },
+    {
+      "id": "s013",
+      "title": "Nối Lại Tình Xưa",
+      "artist": "Mạnh Quỳnh / Như Quỳnh",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "8OAA02drfWs",
+      "tone_label": "Tone song ca",
+      "note": "Song ca kinh điển"
+    },
+    {
+      "id": "s014",
+      "title": "Chuyện Tình Không Dĩ Vãng",
+      "artist": "Quang Lê",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "vXKVv7wMcbo",
+      "tone_label": "Tone nam",
+      "note": "Tâm trạng"
+    },
+    {
+      "id": "s015",
+      "title": "Sương Trắng Miền Quê Ngoại",
+      "artist": "Quang Lê",
+      "voice_groups": [
+        "nam_tram",
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero",
+        "que_huong"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "OncIu4Q5lcQ",
+      "tone_label": "Tone nam",
+      "note": "Chậm rãi, dễ hát"
+    },
+    {
+      "id": "s016",
+      "title": "Đập Vỡ Cây Đàn",
+      "artist": "Quang Lê",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "v1C87yvkTcs",
+      "tone_label": "Tone nam",
+      "note": "Nhiều cảm xúc"
+    },
+    {
+      "id": "s017",
+      "title": "Tương Tư Nàng Ca Sĩ",
+      "artist": "Quang Lê",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "P-cGr7yB5gk",
+      "tone_label": "Tone nam",
+      "note": "Dễ thuộc"
+    },
+    {
+      "id": "s018",
+      "title": "Hai Lối Mộng",
+      "artist": "Quang Lê",
+      "voice_groups": [
+        "nam_trung",
+        "nam_tram"
+      ],
+      "genres": [
+        "bolero",
+        "nhac_xua"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "M1w8_tNaJn8",
+      "tone_label": "Tone nam",
+      "note": "Nhịp chậm"
+    },
+    {
+      "id": "s019",
+      "title": "Ngẫu Hứng Lý Qua Cầu",
+      "artist": "Quang Linh",
+      "voice_groups": [
+        "nam_trung",
+        "nam_cao"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "WcTUDe1fQLY",
+      "tone_label": "Tone nam",
+      "note": "Dân ca Nam Bộ"
+    },
+    {
+      "id": "s020",
+      "title": "Về Đâu Mái Tóc Người Thương",
+      "artist": "Quang Lê",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero",
+        "nhac_xua"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "rfn3e-uOsk8",
+      "tone_label": "Tone nam",
+      "note": "Trữ tình sâu lắng"
+    },
+    {
+      "id": "s021",
+      "title": "Hoa Nở Về Đêm",
+      "artist": "Mạnh Quỳnh",
+      "voice_groups": [
+        "nam_trung",
+        "nam_tram"
+      ],
+      "genres": [
+        "bolero",
+        "nhac_xua"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "aseVH7b4Ja4",
+      "tone_label": "Tone nam",
+      "note": "Nhịp chậm, dễ hát"
+    },
+    {
+      "id": "s022",
+      "title": "Gõ Cửa Trái Tim",
+      "artist": "Quang Lê / Mai Thiên Vân",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "0rmTepOkUXk",
+      "tone_label": "Tone song ca",
+      "note": "Đối đáp dễ thương"
+    },
+    {
+      "id": "s023",
+      "title": "Căn Nhà Màu Tím",
+      "artist": "Hoài Linh",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "jE4GkE-A7dw",
+      "tone_label": "Tone nam",
+      "note": "Vui, dễ thuộc"
+    },
+    {
+      "id": "s024",
+      "title": "Xin Gọi Nhau Là Cố Nhân",
+      "artist": "Lệ Quyên",
+      "voice_groups": [
+        "nu_tram",
+        "nu_trung"
+      ],
+      "genres": [
+        "bolero",
+        "nhac_xua"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "cN3jZqbB0eU",
+      "tone_label": "Tone nữ",
+      "note": "Hợp giọng dày"
+    },
+    {
+      "id": "s025",
+      "title": "Sầu Lẻ Bóng",
+      "artist": "Lệ Quyên",
+      "voice_groups": [
+        "nu_tram",
+        "nu_trung"
+      ],
+      "genres": [
+        "bolero",
+        "nhac_xua"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "AKHumHyYh_4",
+      "tone_label": "Tone nữ",
+      "note": "Sâu lắng"
+    },
+    {
+      "id": "s026",
+      "title": "Hãy Trả Lời Em",
+      "artist": "Lệ Quyên",
+      "voice_groups": [
+        "nu_tram",
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "hard",
+      "youtube_id": "qTaT10L9wpI",
+      "tone_label": "Tone nữ",
+      "note": "Cần nội lực"
+    },
+    {
+      "id": "s027",
+      "title": "Giấc Mơ Có Thật",
+      "artist": "Lệ Quyên",
+      "voice_groups": [
+        "nu_tram",
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "a6IjotpQNGg",
+      "tone_label": "Tone nữ",
+      "note": "Ballad ngọt"
+    },
+    {
+      "id": "s028",
+      "title": "Tình Lỡ",
+      "artist": "Lệ Quyên",
+      "voice_groups": [
+        "nu_tram"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "yI9x6ryWxMA",
+      "tone_label": "Tone nữ",
+      "note": "Hợp giọng trầm dày"
+    },
+    {
+      "id": "s029",
+      "title": "Nỗi Buồn Hoa Phượng",
+      "artist": "Thanh Tuyền",
+      "voice_groups": [
+        "nu_trung",
+        "nu_cao"
+      ],
+      "genres": [
+        "bolero",
+        "nhac_xua"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "ucrHj1iOzts",
+      "tone_label": "Tone nữ",
+      "note": "Tuổi học trò"
+    },
+    {
+      "id": "s030",
+      "title": "Mưa Nửa Đêm",
+      "artist": "Trường Vũ",
+      "voice_groups": [
+        "nam_trung",
+        "nam_tram"
+      ],
+      "genres": [
+        "bolero",
+        "nhac_xua"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "_k4yMIltwQw",
+      "tone_label": "Tone nam",
+      "note": "Nhịp chậm"
+    },
+    {
+      "id": "s031",
+      "title": "Đêm Buồn Tỉnh Lẻ",
+      "artist": "Trường Vũ",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero",
+        "nhac_xua"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "SDwYoM9p2Os",
+      "tone_label": "Tone nam",
+      "note": "Bolero kinh điển"
+    },
+    {
+      "id": "s032",
+      "title": "Phố Đêm",
+      "artist": "Hoàng Oanh",
+      "voice_groups": [
+        "nu_trung",
+        "nu_tram"
+      ],
+      "genres": [
+        "bolero",
+        "nhac_xua"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "FxteKatek6o",
+      "tone_label": "Tone nữ",
+      "note": "Trầm lắng"
+    },
+    {
+      "id": "s033",
+      "title": "Ai Cho Tôi Tình Yêu",
+      "artist": "Chế Linh",
+      "voice_groups": [
+        "nam_tram",
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero",
+        "nhac_xua"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "1VPrHtD89ak",
+      "tone_label": "Tone nam",
+      "note": "Dễ vào nhịp"
+    },
+    {
+      "id": "s034",
+      "title": "Tình Nghèo Có Nhau",
+      "artist": "Dương Hồng Loan / Lưu Ánh Loan",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "RHkmMNKcABg",
+      "tone_label": "Tone nữ",
+      "note": "Tình cảm"
+    },
+    {
+      "id": "s035",
+      "title": "Mùa Xuân Đầu Tiên",
+      "artist": "Thanh Thúy",
+      "voice_groups": [
+        "nu_trung",
+        "nu_tram"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "J31qyaCs-xU",
+      "tone_label": "Tone nữ",
+      "note": "Valse nhẹ nhàng"
+    },
+    {
+      "id": "s036",
+      "title": "Diễm Xưa",
+      "artist": "Khánh Ly",
+      "voice_groups": [
+        "nu_tram"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "mSuWLqarL1A",
+      "tone_label": "Tone nữ",
+      "note": "Nhạc Trịnh, giọng trầm"
+    },
+    {
+      "id": "s037",
+      "title": "Hạ Trắng",
+      "artist": "Khánh Ly",
+      "voice_groups": [
+        "nu_tram"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "xReOG1OH1bc",
+      "tone_label": "Tone nữ",
+      "note": "Nhạc Trịnh"
+    },
+    {
+      "id": "s038",
+      "title": "Biển Nhớ",
+      "artist": "Khánh Ly",
+      "voice_groups": [
+        "nu_tram"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "xr3RCTOqQ2I",
+      "tone_label": "Tone nữ",
+      "note": "Nhạc Trịnh, da diết"
+    },
+    {
+      "id": "s039",
+      "title": "Cát Bụi",
+      "artist": "Khánh Ly",
+      "voice_groups": [
+        "nu_tram"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "zI2FPgPaCBk",
+      "tone_label": "Tone nữ",
+      "note": "Nhạc Trịnh, chiêm nghiệm"
+    },
+    {
+      "id": "s040",
+      "title": "Một Cõi Đi Về",
+      "artist": "Khánh Ly",
+      "voice_groups": [
+        "nu_tram"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "Yo4AKVdFlDs",
+      "tone_label": "Tone nữ",
+      "note": "Nhạc Trịnh, đều nhịp"
+    },
+    {
+      "id": "s041",
+      "title": "Nối Vòng Tay Lớn",
+      "artist": "Khánh Ly",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_xua",
+        "soi_dong"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "A6OzpKUDruE",
+      "tone_label": "Chưa rõ tone",
+      "note": "Hát cả phòng"
+    },
+    {
+      "id": "s042",
+      "title": "Cô Hàng Xóm",
+      "artist": "Quang Lê",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "4QHq4WilFNw",
+      "tone_label": "Tone nam",
+      "note": "Kể chuyện"
+    },
+    {
+      "id": "s043",
+      "title": "Em Ơi Hà Nội Phố",
+      "artist": "Bằng Kiều",
+      "voice_groups": [
+        "nam_cao"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "hard",
+      "youtube_id": "8MHe5KNnRHo",
+      "tone_label": "Tone nam",
+      "note": "Cần quãng rộng"
+    },
+    {
+      "id": "s044",
+      "title": "Nửa Hồn Thương Đau",
+      "artist": "Tuấn Ngọc",
+      "voice_groups": [
+        "nam_tram",
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "hard",
+      "youtube_id": "1-Qu3gkjYsU",
+      "tone_label": "Tone nam",
+      "note": "Nhiều kỹ thuật"
+    },
+    {
+      "id": "s045",
+      "title": "Niệm Khúc Cuối",
+      "artist": "Tuấn Ngọc",
+      "voice_groups": [
+        "nam_tram",
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "ysoNBpwCIck",
+      "tone_label": "Tone nam",
+      "note": "Tình ca kinh điển"
+    },
+    {
+      "id": "s046",
+      "title": "Riêng Một Góc Trời",
+      "artist": "Tuấn Ngọc",
+      "voice_groups": [
+        "nam_tram",
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua",
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "59TrTjBgq04",
+      "tone_label": "Tone nam",
+      "note": "Quý ông trầm ấm"
+    },
+    {
+      "id": "s047",
+      "title": "Bài Không Tên Số 2",
+      "artist": "Tuấn Ngọc",
+      "voice_groups": [
+        "nam_tram"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "mrHtXomf7L4",
+      "tone_label": "Tone nam",
+      "note": "Trầm ấm"
+    },
+    {
+      "id": "s048",
+      "title": "Quê Hương Ba Miền",
+      "artist": "Cẩm Ly / Vân Quang Long",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "hWKlol1E8hQ",
+      "tone_label": "Tone song ca",
+      "note": "Vui, đối đáp"
+    },
+    {
+      "id": "s049",
+      "title": "Bèo Dạt Mây Trôi",
+      "artist": "Anh Thơ",
+      "voice_groups": [
+        "nu_cao"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "hard",
+      "youtube_id": "qFziAHffbfQ",
+      "tone_label": "Tone nữ",
+      "note": "Dân ca, luyến láy"
+    },
+    {
+      "id": "s050",
+      "title": "Lý Cây Bông",
+      "artist": "Cẩm Ly",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "3GXKbWbVBcY",
+      "tone_label": "Tone nữ",
+      "note": "Dân ca ngắn, dễ"
+    },
+    {
+      "id": "s051",
+      "title": "Đất Phương Nam",
+      "artist": "Hương Lan",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "9NGBRqjGi4o",
+      "tone_label": "Tone nữ",
+      "note": "Nhạc phim quen thuộc"
+    },
+    {
+      "id": "s052",
+      "title": "Về Miền Tây",
+      "artist": "Tô Châu",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "nlVrJkV6Rgk",
+      "tone_label": "Tone nữ",
+      "note": "Miền Tây sông nước"
+    },
+    {
+      "id": "s053",
+      "title": "Tình Đất Đỏ Miền Đông",
+      "artist": "Trọng Tấn",
+      "voice_groups": [
+        "nam_cao"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "hard",
+      "youtube_id": "axrGswS8gpI",
+      "tone_label": "Tone nam",
+      "note": "Cần giọng vang"
+    },
+    {
+      "id": "s054",
+      "title": "Khúc Hát Sông Quê",
+      "artist": "Anh Thơ",
+      "voice_groups": [
+        "nu_cao"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "hard",
+      "youtube_id": "qwr-KdoDCME",
+      "tone_label": "Tone nữ",
+      "note": "Nốt cao dài"
+    },
+    {
+      "id": "s055",
+      "title": "Chim Trắng Mồ Côi",
+      "artist": "Đan Trường / Cẩm Ly",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "que_huong",
+        "bolero"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "oGFxM6hcb-U",
+      "tone_label": "Tone song ca",
+      "note": "Song ca buồn"
+    },
+    {
+      "id": "s056",
+      "title": "Mưa Trên Cuộc Tình",
+      "artist": "Đan Trường",
+      "voice_groups": [
+        "nam_trung",
+        "nam_cao"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "adr75P9UwOs",
+      "tone_label": "Tone nam",
+      "note": "Ballad 9x"
+    },
+    {
+      "id": "s057",
+      "title": "Bình Minh Sẽ Mang Em Đi",
+      "artist": "Đàm Vĩnh Hưng",
+      "voice_groups": [
+        "nam_trung",
+        "nam_cao"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "R_qRy7rWLr0",
+      "tone_label": "Tone nam",
+      "note": "Cao trào mạnh"
+    },
+    {
+      "id": "s058",
+      "title": "Say Tình",
+      "artist": "Đàm Vĩnh Hưng",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad",
+        "soi_dong"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "HrM0hmNFY_o",
+      "tone_label": "Tone nam",
+      "note": "Quậy được"
+    },
+    {
+      "id": "s059",
+      "title": "Dấu Mưa",
+      "artist": "Trung Quân",
+      "voice_groups": [
+        "nam_cao"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "hard",
+      "youtube_id": "0HEcj1cOWDc",
+      "tone_label": "Tone nam",
+      "note": "Falsetto nhẹ"
+    },
+    {
+      "id": "s060",
+      "title": "Trót Yêu",
+      "artist": "Trung Quân",
+      "voice_groups": [
+        "nam_cao"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "vtu0R5tJb3I",
+      "tone_label": "Tone nam",
+      "note": "Nhẹ, cao"
+    },
+    {
+      "id": "s061",
+      "title": "Cơn Mưa Ngang Qua",
+      "artist": "Sơn Tùng M-TP",
+      "voice_groups": [
+        "nam_cao",
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "d-kVRXCKr0o",
+      "tone_label": "Tone nam",
+      "note": "Có đoạn rap"
+    },
+    {
+      "id": "s062",
+      "title": "Em Của Ngày Hôm Qua",
+      "artist": "Sơn Tùng M-TP",
+      "voice_groups": [
+        "nam_cao",
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "bIX7uwVZ6Wg",
+      "tone_label": "Chưa rõ tone",
+      "note": "Khuấy động"
+    },
+    {
+      "id": "s063",
+      "title": "Nơi Này Có Anh",
+      "artist": "Sơn Tùng M-TP",
+      "voice_groups": [
+        "nam_cao",
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "d0d9L6oLAMI",
+      "tone_label": "Chưa rõ tone",
+      "note": "Ngọt ngào"
+    },
+    {
+      "id": "s064",
+      "title": "Chúng Ta Của Hiện Tại",
+      "artist": "Sơn Tùng M-TP",
+      "voice_groups": [
+        "nam_cao"
+      ],
+      "genres": [
+        "nhac_tre",
+        "ballad"
+      ],
+      "difficulty": "hard",
+      "youtube_id": "ebnN0xIt_oU",
+      "tone_label": "Tone nam",
+      "note": "Nhiều nốt cao"
+    },
+    {
+      "id": "s065",
+      "title": "Lạc Trôi",
+      "artist": "Sơn Tùng M-TP",
+      "voice_groups": [
+        "nam_cao"
+      ],
+      "genres": [
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "hard",
+      "youtube_id": "bn3Co1w3Uyo",
+      "tone_label": "Tone nam",
+      "note": "Drop sôi động"
+    },
+    {
+      "id": "s066",
+      "title": "Muộn Rồi Mà Sao Còn",
+      "artist": "Sơn Tùng M-TP",
+      "voice_groups": [
+        "nam_cao",
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "sMj8ylIS7Ow",
+      "tone_label": "Tone nam",
+      "note": "Điệp khúc bắt tai"
+    },
+    {
+      "id": "s067",
+      "title": "Cắt Đôi Nỗi Sầu",
+      "artist": "Tăng Duy Tân",
+      "voice_groups": [
+        "nam_trung",
+        "nam_cao"
+      ],
+      "genres": [
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "iIsfYYw4b2A",
+      "tone_label": "Tone nam",
+      "note": "Dễ khuấy động, điệp khúc bắt tai"
+    },
+    {
+      "id": "s068",
+      "title": "Bên Trên Tầng Lầu",
+      "artist": "Tăng Duy Tân",
+      "voice_groups": [
+        "nam_trung",
+        "nam_cao"
+      ],
+      "genres": [
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "cgldbr5ODHs",
+      "tone_label": "Tone nam",
+      "note": "Hát cả phòng"
+    },
+    {
+      "id": "s069",
+      "title": "Waiting For You",
+      "artist": "MONO",
+      "voice_groups": [
+        "nam_cao"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "3pFUNPGv1h0",
+      "tone_label": "Chưa rõ tone",
+      "note": "Bắt tai"
+    },
+    {
+      "id": "s070",
+      "title": "Có Chắc Yêu Là Đây",
+      "artist": "Sơn Tùng M-TP",
+      "voice_groups": [
+        "nam_cao",
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "eBw0JAVLoQE",
+      "tone_label": "Tone nam",
+      "note": "Vui, trẻ"
+    },
+    {
+      "id": "s071",
+      "title": "Phía Sau Một Cô Gái",
+      "artist": "Soobin Hoàng Sơn",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad",
+        "nhac_tre"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "xLv6Ylcv6F0",
+      "tone_label": "Tone nam",
+      "note": "Quốc dân phòng karaoke"
+    },
+    {
+      "id": "s072",
+      "title": "Yêu Một Người Có Lẽ",
+      "artist": "Lou Hoàng / Miu Lê",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "4K76dxm_J6U",
+      "tone_label": "Tone song ca",
+      "note": "Song ca dễ thương"
+    },
+    {
+      "id": "s073",
+      "title": "Buồn Của Anh",
+      "artist": "Đạt G / Masew",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre",
+        "ballad"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "WjfDqmU6rlg",
+      "tone_label": "Tone nam",
+      "note": "Đều, dễ hát"
+    },
+    {
+      "id": "s074",
+      "title": "Bạc Phận",
+      "artist": "Jack / K-ICM",
+      "voice_groups": [
+        "nam_cao",
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "OdgIqoVZmJI",
+      "tone_label": "Tone nam",
+      "note": "Âm hưởng dân gian"
+    },
+    {
+      "id": "s075",
+      "title": "Sóng Gió",
+      "artist": "Jack / K-ICM",
+      "voice_groups": [
+        "nam_cao",
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "jmfxth5ydH4",
+      "tone_label": "Tone nam",
+      "note": "Dễ thuộc"
+    },
+    {
+      "id": "s076",
+      "title": "Hồng Nhan",
+      "artist": "Jack",
+      "voice_groups": [
+        "nam_cao",
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "wBiAYS8L4eM",
+      "tone_label": "Tone nam",
+      "note": "Dễ thuộc"
+    },
+    {
+      "id": "s077",
+      "title": "Hoa Nở Không Màu",
+      "artist": "Hoài Lâm",
+      "voice_groups": [
+        "nam_trung",
+        "nam_cao"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "QD80ebxomss",
+      "tone_label": "Tone nam",
+      "note": "Cảm xúc"
+    },
+    {
+      "id": "s078",
+      "title": "Buồn Làm Chi Em Ơi",
+      "artist": "Hoài Lâm",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "9KqoUVIOWTk",
+      "tone_label": "Tone nam",
+      "note": "Dễ hát"
+    },
+    {
+      "id": "s079",
+      "title": "Vợ Người Ta",
+      "artist": "Phan Mạnh Quỳnh",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "QSxW5JFeXoo",
+      "tone_label": "Tone nam",
+      "note": "Cả phòng cùng hát"
+    },
+    {
+      "id": "s080",
+      "title": "Có Chàng Trai Viết Lên Cây",
+      "artist": "Phan Mạnh Quỳnh",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "ixc2-uNI7yw",
+      "tone_label": "Tone nam",
+      "note": "Nhạc phim Mắt Biếc"
+    },
+    {
+      "id": "s081",
+      "title": "Anh Ơi Ở Lại",
+      "artist": "Chi Pu",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "dhIUrfoGqEo",
+      "tone_label": "Tone nữ",
+      "note": "Quãng vừa phải"
+    },
+    {
+      "id": "s082",
+      "title": "Người Lạ Ơi",
+      "artist": "Karik / Orange",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "u62xH5MlRX8",
+      "tone_label": "Chưa rõ tone",
+      "note": "Có đoạn rap"
+    },
+    {
+      "id": "s083",
+      "title": "Bông Hoa Đẹp Nhất",
+      "artist": "Quân A.P",
+      "voice_groups": [
+        "nam_trung",
+        "nam_cao"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "SulBt2K1mgs",
+      "tone_label": "Tone nam",
+      "note": "Ballad buồn"
+    },
+    {
+      "id": "s084",
+      "title": "Ai Là Người Thương Em",
+      "artist": "Quân A.P",
+      "voice_groups": [
+        "nam_trung",
+        "nam_cao"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "zNnAa6QB1H4",
+      "tone_label": "Tone nam",
+      "note": "Ballad buồn"
+    },
+    {
+      "id": "s085",
+      "title": "Chắc Ai Đó Sẽ Về",
+      "artist": "Sơn Tùng M-TP",
+      "voice_groups": [
+        "nam_cao",
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "hGb3x97ow_w",
+      "tone_label": "Tone nam",
+      "note": "Ballad quen thuộc"
+    },
+    {
+      "id": "s086",
+      "title": "Họa Mi Tóc Nâu",
+      "artist": "Mỹ Tâm",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "w1EycLjTRPw",
+      "tone_label": "Chưa rõ tone",
+      "note": "Vui tươi"
+    },
+    {
+      "id": "s087",
+      "title": "Ước Gì",
+      "artist": "Mỹ Tâm",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "uZxLbZJXPzY",
+      "tone_label": "Tone nữ",
+      "note": "Kinh điển của Mỹ Tâm"
+    },
+    {
+      "id": "s088",
+      "title": "Người Hãy Quên Em Đi",
+      "artist": "Mỹ Tâm",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_tre",
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "NuF5s4dm3aM",
+      "tone_label": "Tone nữ",
+      "note": "Dễ thuộc"
+    },
+    {
+      "id": "s089",
+      "title": "Đừng Hỏi Em",
+      "artist": "Mỹ Tâm",
+      "voice_groups": [
+        "nu_trung",
+        "nu_tram"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "HLei-LDvJrQ",
+      "tone_label": "Tone nữ",
+      "note": "Nhẹ, tâm trạng"
+    },
+    {
+      "id": "s090",
+      "title": "Cây Đàn Sinh Viên",
+      "artist": "Mỹ Tâm",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "wDWxgBVBCK0",
+      "tone_label": "Tone nữ",
+      "note": "Hát nhóm"
+    },
+    {
+      "id": "s091",
+      "title": "Chuyện Như Chưa Bắt Đầu",
+      "artist": "Mỹ Tâm",
+      "voice_groups": [
+        "nu_trung",
+        "nu_tram"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "ZhC-vM5BKN8",
+      "tone_label": "Tone nữ",
+      "note": "Tâm trạng"
+    },
+    {
+      "id": "s092",
+      "title": "Em Gái Mưa",
+      "artist": "Hương Tràm",
+      "voice_groups": [
+        "nu_cao",
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "hard",
+      "youtube_id": "pDhPyc11dqw",
+      "tone_label": "Tone nữ",
+      "note": "Điệp khúc cao"
+    },
+    {
+      "id": "s093",
+      "title": "Duyên Mình Lỡ",
+      "artist": "Hương Tràm",
+      "voice_groups": [
+        "nu_cao",
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "hard",
+      "youtube_id": "55JtcH0uyfs",
+      "tone_label": "Tone nữ",
+      "note": "Nhiều nội lực"
+    },
+    {
+      "id": "s094",
+      "title": "Bùa Yêu",
+      "artist": "Bích Phương",
+      "voice_groups": [
+        "nu_trung",
+        "nu_cao"
+      ],
+      "genres": [
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "3oi9hvYiiWE",
+      "tone_label": "Chưa rõ tone",
+      "note": "Vui, bắt tai"
+    },
+    {
+      "id": "s095",
+      "title": "Gửi Anh Xa Nhớ",
+      "artist": "Bích Phương",
+      "voice_groups": [
+        "nu_cao",
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "T2Zy0WZwmWg",
+      "tone_label": "Tone nữ",
+      "note": "Trong trẻo"
+    },
+    {
+      "id": "s096",
+      "title": "Mình Yêu Nhau Đi",
+      "artist": "Bích Phương",
+      "voice_groups": [
+        "nu_trung",
+        "nu_cao"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "F8Ye89JS82A",
+      "tone_label": "Chưa rõ tone",
+      "note": "Dễ thương"
+    },
+    {
+      "id": "s097",
+      "title": "Đi Đu Đưa Đi",
+      "artist": "Bích Phương",
+      "voice_groups": [
+        "nu_trung",
+        "nu_cao"
+      ],
+      "genres": [
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "42JWjY_Kgo8",
+      "tone_label": "Tone nữ",
+      "note": "Khuấy động phòng hát"
+    },
+    {
+      "id": "s098",
+      "title": "Chuyến Đò Quê Hương",
+      "artist": "Cẩm Ly",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "mGBbfCCIQmU",
+      "tone_label": "Tone nữ",
+      "note": "Tình quê"
+    },
+    {
+      "id": "s099",
+      "title": "Sai Người Sai Thời Điểm",
+      "artist": "Thanh Hưng",
+      "voice_groups": [
+        "nam_trung",
+        "nam_cao"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "dZ590qdgeOA",
+      "tone_label": "Tone nam",
+      "note": "Ballad buồn"
+    },
+    {
+      "id": "s100",
+      "title": "Đúng Người Đúng Thời Điểm",
+      "artist": "Thanh Hưng",
+      "voice_groups": [
+        "nam_trung",
+        "nam_cao"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "o61PfSQHVcg",
+      "tone_label": "Tone nam",
+      "note": "Ballad buồn"
+    },
+    {
+      "id": "s101",
+      "title": "Sau Tất Cả",
+      "artist": "Erik",
+      "voice_groups": [
+        "nam_cao"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "DZSp3fDhkiE",
+      "tone_label": "Tone nam",
+      "note": "Giọng sáng"
+    },
+    {
+      "id": "s102",
+      "title": "Có Tất Cả Nhưng Thiếu Anh",
+      "artist": "Erik",
+      "voice_groups": [
+        "nam_cao"
+      ],
+      "genres": [
+        "ballad",
+        "nhac_tre"
+      ],
+      "difficulty": "hard",
+      "youtube_id": "pHYvnZgZihI",
+      "tone_label": "Tone nam",
+      "note": "Nốt cao"
+    },
+    {
+      "id": "s103",
+      "title": "Ngày Mai Em Đi",
+      "artist": "Lê Hiếu / Soobin / Touliver",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "L8eTRKLOJL4",
+      "tone_label": "Tone nam",
+      "note": "Tropical vui"
+    },
+    {
+      "id": "s104",
+      "title": "Nàng Thơ",
+      "artist": "Hoàng Dũng",
+      "voice_groups": [
+        "nam_trung",
+        "nam_tram"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "PNETGoS-X-M",
+      "tone_label": "Tone nam",
+      "note": "Nhẹ nhàng"
+    },
+    {
+      "id": "s105",
+      "title": "Tháng Tư Là Lời Nói Dối Của Em",
+      "artist": "Hà Anh Tuấn",
+      "voice_groups": [
+        "nam_tram",
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "6WkOEPpEKl0",
+      "tone_label": "Tone nam",
+      "note": "Trầm ấm"
+    },
+    {
+      "id": "s106",
+      "title": "Tháng Mấy Em Nhớ Anh",
+      "artist": "Hà Anh Tuấn",
+      "voice_groups": [
+        "nam_tram",
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "f6TCfUxxXyY",
+      "tone_label": "Tone nam",
+      "note": "Trầm ấm, dễ hát"
+    },
+    {
+      "id": "s107",
+      "title": "Xe Đạp",
+      "artist": "Thùy Chi",
+      "voice_groups": [
+        "nu_cao"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "medium",
+      "youtube_id": "2m0ypnZVUzs",
+      "tone_label": "Tone nữ",
+      "note": "Trong trẻo"
+    },
+    {
+      "id": "s108",
+      "title": "Giấc Mơ Trưa",
+      "artist": "Thùy Chi",
+      "voice_groups": [
+        "nu_cao"
+      ],
+      "genres": [
+        "nhac_tre",
+        "que_huong"
+      ],
+      "difficulty": "hard",
+      "youtube_id": "jLby3LGT9UA",
+      "tone_label": "Tone nữ",
+      "note": "Bay bổng"
+    },
+    {
+      "id": "s109",
+      "title": "Lạ Lùng",
+      "artist": "Vũ.",
+      "voice_groups": [
+        "nam_tram",
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad",
+        "nhac_tre"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "oXxb-UTywzQ",
+      "tone_label": "Tone nam",
+      "note": "Indie, trầm"
+    },
+    {
+      "id": "s110",
+      "title": "Bước Qua Nhau",
+      "artist": "Vũ.",
+      "voice_groups": [
+        "nam_tram",
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad",
+        "nhac_tre"
+      ],
+      "difficulty": "easy",
+      "youtube_id": "pH7-4DR-sTs",
+      "tone_label": "Tone nam",
+      "note": "Indie, trầm"
+    },
+    {
+      "id": "s111",
+      "title": "Ngày Mai Người Ta Lấy Chồng",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "Vv2mtx5ZWwE",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s112",
+      "title": "Một Thuở Yêu Người",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "P039bnLgyZY",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s113",
+      "title": "Cho Em Gần Anh Thêm Chút Nữa",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "6skOh_0xSu4",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s114",
+      "title": "Nơi Tình Yêu Bắt Đầu",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad",
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "YAhHS8lKXmg",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s115",
+      "title": "Dĩ Vãng Nhạt Nhòa",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "nIP9GoDElSY",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s116",
+      "title": "Cỏ Úa",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "lFmqMIlDO7U",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s117",
+      "title": "Từng Yêu",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "-Wy9G6KHHhE",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s118",
+      "title": "Một Thời Đã Xa",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "vnuMCY_LNgE",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s119",
+      "title": "Có Khi Nào Rời Xa",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "iNag0eh94gY",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s120",
+      "title": "Linh Hồn Tượng Đá",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "",
+      "youtube_id": "D-GMtikSfeA",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s121",
+      "title": "Chờ Đông",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "",
+      "youtube_id": "4KteqFJ-D-M",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s122",
+      "title": "Thư Tình Em Gái",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero",
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "Oc_E32itLho",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s123",
+      "title": "Khóc Thầm",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "",
+      "youtube_id": "9oQvmqxIpPs",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s124",
+      "title": "Gõ Cửa",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "",
+      "youtube_id": "nEV8j0cxQD4",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s125",
+      "title": "Căn Nhà Dĩ Vãng",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "",
+      "youtube_id": "5XQbOsrQTUo",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s126",
+      "title": "Xin Em Đừng Khóc Vu Quy",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "",
+      "youtube_id": "rYtEwN_GK2c",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s127",
+      "title": "Qua Cơn Mê",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "",
+      "youtube_id": "f58nc2_f2Wg",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s128",
+      "title": "Bài Ca Kỷ Niệm",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero",
+        "ballad",
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "S9f7YiKJ8Ag",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s129",
+      "title": "Người Phu Kéo Mo Cau",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "",
+      "youtube_id": "jdXECNLbWkI",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s130",
+      "title": "Ngày Xưa Anh Nói",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "bolero",
+        "ballad",
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "CXi-2aPybGo",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s131",
+      "title": "Đường Tím Bằng Lăng",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "bolero",
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "pN-xChk_SPU",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s132",
+      "title": "Chiều Sân Ga",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "bolero",
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "c_DfOnc9w-Y",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s133",
+      "title": "Sao Út Nỡ Vội Lấy Chồng",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "",
+      "youtube_id": "sZ_uakON6SY",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s134",
+      "title": "Vì Lỡ Thương Nhau",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "bolero"
+      ],
+      "difficulty": "",
+      "youtube_id": "GI3T0ACerY0",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s135",
+      "title": "Người Lạ Thoáng Qua",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad",
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "ARrhOKyfJzg",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s136",
+      "title": "Rời Bỏ",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "0FQpr_HPQCc",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s137",
+      "title": "Gặp Nhưng Không Ở Lại",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "g5swLzGGjEs",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s138",
+      "title": "Ngày Chưa Giông Bão",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "nO8MD4LtXao",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s139",
+      "title": "Phai Dấu Cuộc Tình",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "sFEmOio0kP4",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s140",
+      "title": "Dấu Chôn Tình Buồn",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "oobNOwUdzYk",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s141",
+      "title": "Tình Như Lá Bay Xa",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "ivpzxgoC15g",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s142",
+      "title": "Đừng Như Thói Quen",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "bdt6a5dwXf8",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s143",
+      "title": "Yêu Mãi Ngàn Năm",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "EAuNTJUWxK4",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s144",
+      "title": "Thôi Đừng Chiêm Bao",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "H3UjtmGRRqM",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s145",
+      "title": "Trai Tài Gái Sắc",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "ballad",
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "UCtpYCmKgaE",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s146",
+      "title": "Lời Nguyền",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "ballad",
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "Nx5TJQ4fAhI",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s147",
+      "title": "Ngôi Sao Lẻ Loi",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "Y2-EF_4zk4Q",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s148",
+      "title": "Mộng Hoa Sim",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "8nf5xF9IOMs",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s149",
+      "title": "Tủi Phận",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "QNf4CmQqWfA",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s150",
+      "title": "Đến Khi Nào",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "OYaXPb7Fgnk",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s151",
+      "title": "Thương Biệt Ly",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "0gAtpSVdSr4",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s152",
+      "title": "Sự Ưu Tiên Của Em",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "9ZMRv5Hu5m0",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s153",
+      "title": "E Là Không Thể",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "ZTtVTvFV7rI",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s154",
+      "title": "Trăm Năm Không Quên",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "pa51ZRW7MAs",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s155",
+      "title": "Bên Ấy Anh Có Ai Rồi",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "u6SVYszzQg4",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s156",
+      "title": "Tình Anh",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "8LfkO2VnKq4",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s157",
+      "title": "Cơn Mưa Tình Yêu",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "Ei1ffZaC9x4",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s158",
+      "title": "Gặp Nhau Giữa Rừng Mơ",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "txPfLYEMZNI",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s159",
+      "title": "Nợ Duyên",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "m_Aqq2MTHsE",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s160",
+      "title": "Vầng Trăng Khóc",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "WPNbPem81SI",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s161",
+      "title": "Cà Phê Miệt Vườn",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "MZYXkqEs1xg",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s162",
+      "title": "Túp Lều Lý Tưởng",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "XawNuY-lAas",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s163",
+      "title": "Thề Non Hẹn Biển",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_tre",
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "dBEemT1lawM",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s164",
+      "title": "Ngày Em Ra Đi",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "wcej1H9QVZc",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s165",
+      "title": "Sầu Đông",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "IpPrIQfdb8k",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s166",
+      "title": "Lối Về Xóm Nhỏ",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "0h4l-3ey2Ik",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s167",
+      "title": "Mười Năm Đợi Chờ",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "GpnJJEodg78",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s168",
+      "title": "Tàu Anh Qua Núi",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "7HQqGcz6UyM",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s169",
+      "title": "Vào Đời",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "zA5FnUn-4NY",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s170",
+      "title": "Hãy Hát Lên",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "zap4QIAEQck",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s171",
+      "title": "Hãy Cho Tôi",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "-NC7xruxm9w",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s172",
+      "title": "Tuổi Mộng Xứ Đông",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "3-fijR1Cftg",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s173",
+      "title": "Nắng Chiều",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "01nLzOo4fUU",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s174",
+      "title": "Thương Nhau Lý Tơ Hồng",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "3izLfWd2MqM",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s175",
+      "title": "Tình Nhỏ Mau Quên",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "zdii_pRvOFU",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s176",
+      "title": "Thuyền Hoa",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "soi_dong"
+      ],
+      "difficulty": "",
+      "youtube_id": "73_hi_Q7ixM",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s177",
+      "title": "Việt Nam Quê Hương Tôi",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "",
+      "youtube_id": "26bkLD4C-ok",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s178",
+      "title": "Quê Hương",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "",
+      "youtube_id": "AIdm_0ovHXs",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s179",
+      "title": "Tình Ca Quê Hương",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "",
+      "youtube_id": "hDnEZgE1ZZY",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s180",
+      "title": "Ngợi Ca Quê Hương Em",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "",
+      "youtube_id": "vd4xyCa3R9g",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s181",
+      "title": "Tàu Về Quê Hương",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "",
+      "youtube_id": "_IXmYemdyXI",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s182",
+      "title": "Quỳnh Hương",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "",
+      "youtube_id": "F7l_bnQpC-w",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s183",
+      "title": "Gợi Nhớ Quê Hương",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "",
+      "youtube_id": "mQ7NAEVydag",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s184",
+      "title": "Nắng Ấm Quê Hương",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "que_huong"
+      ],
+      "difficulty": "",
+      "youtube_id": "4fD0tg0L8mY",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s185",
+      "title": "Tìm Lại Người Xưa",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "qg6uCstyRDA",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s186",
+      "title": "Lời Tình Viết Vội",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "lMw_4Wdqkyw",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s187",
+      "title": "Mười Năm Tình Cũ",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "nbN7Vc5GyZo",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s188",
+      "title": "Thuở Ấy Có Em",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "JE-oNmZD5hs",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s189",
+      "title": "Cảm Ơn",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "h-XMpAQ7Y-8",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s190",
+      "title": "Đưa Em Vào Hạ",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "dsnL4-AXLlM",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s191",
+      "title": "Lệ Đá",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "scD3-30Txg0",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s192",
+      "title": "Tình Bơ Vơ",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "xwRcJc-5_nA",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s193",
+      "title": "Lối Thu Xưa",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "Ot160Oldp_c",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s194",
+      "title": "Hai Vì Sao Lạc",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "5M0yRrRwSIA",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s195",
+      "title": "Hãy Quên Anh",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "CXCuKn-qi4E",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s196",
+      "title": "Hoa Tím Người Xưa",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "HasF8Y3mwgE",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s197",
+      "title": "Mùa Xuân Đó Có Em",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "WnYTCr76zhY",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s198",
+      "title": "Trường Cũ Tình Xưa",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "SeAUFjcbdk0",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s199",
+      "title": "Vạn Lối Sầu",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "9aKFJ2SM6iQ",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s200",
+      "title": "Hương Tình Cũ",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "OtbLbUtGA-M",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s201",
+      "title": "Tựa Cánh Bèo Trôi",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "X80X077s4TA",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s202",
+      "title": "Tình Đời",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "b3x1QCnDzyY",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s203",
+      "title": "Lưu Bút Ngày Xanh",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "RAyqGlc9bvI",
+      "tone_label": "Tone song ca",
+      "note": ""
+    }
+  ]
+}
