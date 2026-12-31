@@ -4258,6 +4258,126 @@
       "youtube_id": "-TJT_He-iho",
       "tone_label": "Tone song ca",
       "note": ""
+    },
+    {
+      "id": "s273",
+      "title": "Khói Thuốc Đợi Chờ",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "ybMuHXRCgCA",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s274",
+      "title": "Vì Một Người Ra Đi",
+      "artist": "",
+      "voice_groups": [
+        "nam_trung"
+      ],
+      "genres": [
+        "nhac_tre"
+      ],
+      "difficulty": "",
+      "youtube_id": "F1gGNaaPBS0",
+      "tone_label": "Tone nam",
+      "note": ""
+    },
+    {
+      "id": "s275",
+      "title": "Một Ngàn Nỗi Đau",
+      "artist": "",
+      "voice_groups": [
+        "nu_trung"
+      ],
+      "genres": [
+        "ballad"
+      ],
+      "difficulty": "",
+      "youtube_id": "o_J5Qdi8yS8",
+      "tone_label": "Tone nữ",
+      "note": ""
+    },
+    {
+      "id": "s276",
+      "title": "Những Đồi Hoa Sim",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "oPQtQ9jroG8",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s277",
+      "title": "Tâm Sự Với Em",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "lQyGKQwiGio",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s278",
+      "title": "Tạ Từ Trong Đêm",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "2kgCks1cBSU",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s279",
+      "title": "Hái Hoa Rừng Cho Em",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "GjOCO_L6O74",
+      "tone_label": "Tone song ca",
+      "note": ""
+    },
+    {
+      "id": "s280",
+      "title": "Sao Chưa Thấy Hồi Âm",
+      "artist": "",
+      "voice_groups": [
+        "song_ca"
+      ],
+      "genres": [
+        "nhac_xua"
+      ],
+      "difficulty": "",
+      "youtube_id": "TWENSOzPaBk",
+      "tone_label": "Tone song ca",
+      "note": ""
     }
   ]
 }
